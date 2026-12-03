@@ -165,3 +165,19 @@ DEMO.md       demo script
 ## Adapting it for a client
 
 HubSpot works out of the box (above). For another system (Salesforce, Pipedrive, Postgres), add a module next to `db.py` and `hubspot.py` with the same functions. All data access goes through about ten plain functions (`find_deals`, `get_deal`, `add_activity`, `update_deal`…), and `server.py` contains no SQL, so the tools, validation and error messages carry over unchanged. Keep those function signatures, and change the thresholds in `logic.py` to match their sales process. The design notes in [DESIGN.md](DESIGN.md) are the part that carries over.
+
+---
+
+## About
+
+Built by **Amanpreet Kaur**, founder of [Langkraft AI](https://langkraft.ai). Langkraft AI builds AI agents, MCP integrations and LLM apps that run in production, with a person approving anything that matters.
+
+- Website: [langkraft.ai](https://langkraft.ai)
+- LinkedIn: [linkedin.com/in/amanpreet-kaur-91b9b754](https://www.linkedin.com/in/amanpreet-kaur-91b9b754)
+- Email: [amanpreet@langkraft.ai](mailto:amanpreet@langkraft.ai)
+
+Want this adapted to your CRM, your sales process or another system? [Book a free 30-minute call](https://langkraft.ai/contact).
+
+## License
+
+[MIT](LICENSE). You're free to use and adapt it; please keep the copyright notice.
