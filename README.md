@@ -168,16 +168,6 @@ HubSpot works out of the box (above). For another system (Salesforce, Pipedrive,
 
 ---
 
-## About
-
-Built by **Amanpreet Kaur**, founder of [Langkraft AI](https://langkraft.ai). Langkraft AI builds AI agents, MCP integrations and LLM apps that run in production, with a person approving anything that matters.
-
-- Website: [langkraft.ai](https://langkraft.ai)
-- LinkedIn: [linkedin.com/in/amanpreet-kaur-91b9b754](https://www.linkedin.com/in/amanpreet-kaur-91b9b754)
-- Email: [amanpreet@langkraft.ai](mailto:amanpreet@langkraft.ai)
-
-Want this adapted to your CRM, your sales process or another system? [Book a free 30-minute call](https://langkraft.ai/contact).
-
 ## License
 
 [MIT](LICENSE). You're free to use and adapt it; please keep the copyright notice.
