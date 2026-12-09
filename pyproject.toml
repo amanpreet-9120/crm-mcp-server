@@ -4,7 +4,7 @@ version = "1.0.0"
 description = "An MCP server that lets Claude work a B2B sales pipeline: find risks, summarise the pipeline, draft follow-ups, and log activity safely."
 requires-python = ">=3.10"
 license = { text = "MIT" }
-authors = [{ name = "Amanpreet Kaur", email = "amanpreet@langkraft.ai" }]
+authors = [{ name = "Amanpreet Kaur" }]
 dependencies = [
     "mcp>=2.3,<3",
     "uvicorn>=0.31",
